@@ -1,0 +1,38 @@
+# =========================
+# Spring Boot
+# =========================
+/target/
+/*.log
+/.classpath
+/.project
+/.settings/
+.mvn/
+mvnw
+mvnw.cmd
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+build/
+dist/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE files
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Env files
+# =========================
+.env
+# MySQL Docker data
+Kanban-data/
